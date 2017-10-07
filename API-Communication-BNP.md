@@ -26,3 +26,7 @@ getState -> Permet de récupérer l'état du paiement
 https://documentation.mercanet.bnpparibas.net/index.php/Accueil
 
 https://docs.python.org/2/library/json.html
+#### Identification des transaction
+* mode TransactionReference qui est une référence unique pour toute la vie de la transaction (mode par défaut)
+* mode TransactionId qui est un identifiant unique sur la journée (mode d’identification historique sur Mercanet), et il faut stocker l'ID et la date pour accéder aux opérations de caisse
+
