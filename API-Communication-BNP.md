@@ -21,6 +21,9 @@ L'état peut prendre 4 valeurs:
 initPayment -> Permet d'initialiser un paiement
 getState -> Permet de récupérer l'état du paiement
 
+
+A chaque transaction validée, on recalcule l'état payé ou non de la commande associée
+
 ### Documentation
 
 https://documentation.mercanet.bnpparibas.net/index.php/Accueil
