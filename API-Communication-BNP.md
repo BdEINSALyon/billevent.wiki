@@ -4,7 +4,7 @@ La dévellopement se fera sur la branche feature/mercanet.
 
 ### L'objet Transaction
 
-#####Les Attributs
+##### Les Attributs
 
 Une transaction possède un ID, un montant et un état.
 
@@ -16,7 +16,7 @@ L'état peut prendre 4 valeurs:
 * PAID: Si la transaction a été payée
 * CANCELED: Si la transaction a été annulée
 
-#####Les méthodes
+##### Les méthodes
 
 initPayment -> Permet d'initialiser un paiement
 getState -> Permet de récupérer l'état du paiement
