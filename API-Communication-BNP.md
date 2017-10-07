@@ -17,7 +17,7 @@ Client représente le payeur (C PAS FRANCAIS).
 
 Cart représente le panier du client
 
-La date est celle de la création de la 
+La date est celle de la création de la commande
 
 Le STATE peut prendre 4 valeurs:
 * 0->INITIATED: Si la transaction a été crée
