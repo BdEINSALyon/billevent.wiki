@@ -6,15 +6,24 @@ La dévellopement se fera sur la branche feature/mercanet.
 
 ##### Les Attributs
 
-Une transaction possède un ID, un montant et un état.
+| ID | Amount | State | Client | Cart | (Payment Mean) | Date | 
+|----|--------|-------|--------|------|----------------|------|
+| PK | int | INT | FK | FK | FK | Timestamp |
+
 
 L'ID est l'ID unique de transaction, il est le même que celui qu'on envoie à la BNP.
 
-L'état peut prendre 4 valeurs:
-* INITIATED: Si la transaction a été crée
-* WAITING: Si l'utilisateur a été redirigé vers MercaNet
-* PAID: Si la transaction a été payée
-* CANCELED: Si la transaction a été annulée
+Client représente le payeur (C PAS FRANCAIS).
+
+Cart représente le panier du client
+
+La date est celle de la création de la 
+
+Le STATE peut prendre 4 valeurs:
+* 0->INITIATED: Si la transaction a été crée
+* 1->WAITING: Si l'utilisateur a été redirigé vers MercaNet
+* 2->PAID: Si la transaction a été payée
+* 3->CANCELED: Si la transaction a été annulée
 
 ##### Les méthodes
 
