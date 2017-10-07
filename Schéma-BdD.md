@@ -3,6 +3,7 @@ Vous trouverez ici le schéma de la Base de Donnée utilisée dans le projet Bil
 
 ## Recommandations pour lire le schéma
 Pour éditer le schéma, il est recommandé d'utiliser MySQLWorkbench, logiciel avec lequel a été conçu le schéma. 
+
 Lien de l'éditeur : https://www.mysql.com/fr/products/workbench/
 
 ## Aperçu de la BdD
