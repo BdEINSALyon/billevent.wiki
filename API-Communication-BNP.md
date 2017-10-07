@@ -4,6 +4,7 @@ La dévellopement se fera sur la branche feature/mercanet.
 ### L'objet Transaction
 
 Une transaction possède un ID, un montant et un état.
+
 L'ID est l'ID unique de transaction, il est le même que celui qu'on envoie à la BNP.
 
 L'état peut prendre 3 valeurs:
