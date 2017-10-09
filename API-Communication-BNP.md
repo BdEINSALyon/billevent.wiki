@@ -1,4 +1,4 @@
-La dévellopement se fera sur la branche feature/mercanet.
+La développement se fera sur la branche feature/mercanet.
 
 ## Fonctionnement de l'API
 
