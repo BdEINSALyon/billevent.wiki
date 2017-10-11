@@ -38,6 +38,7 @@ A chaque transaction validée, on recalcule l'état payé ou non de la commande 
 https://documentation.mercanet.bnpparibas.net/index.php/Accueil
 https://documentation.mercanet.bnpparibas.net/index.php/Interface_JSON
 https://docs.python.org/2/library/json.html
+http://www.django-rest-framework.org/api-guide/requests/
 #### Identification des transaction
 * mode TransactionReference qui est une référence unique pour toute la vie de la transaction (mode par défaut)
 * mode TransactionId qui est un identifiant unique sur la journée (mode d’identification historique sur Mercanet), et il faut stocker l'ID et la date pour accéder aux opérations de caisse
