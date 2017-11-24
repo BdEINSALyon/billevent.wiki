@@ -1,7 +1,7 @@
-La développement se fera sur la branche feature/mercanet.
-
 ## Fonctionnement de l'API
-
+[WIP] on envoie l'id de la transaction à effectuer à /pay/{id}, l'api récupère le montant à faire payer depuis la DB et ça gère tout tout seul
+après le paiement, le client est redirigé vers /pay/{id}/check/ pour que l'api vérifie la transaction auprès de mercanet
+LE MONTANT EST EN CENTIMES
 ### L'objet Transaction
 
 ##### Les Attributs
