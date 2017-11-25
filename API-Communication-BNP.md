@@ -16,7 +16,13 @@ Data : captureDay=0|captureMode=AUTHOR_CAPTURE|currencyCode=978|merchantId=21100
 InterfaceVersion : HP_2.16
 
 ```
-
+### Valeurs des champs envoyés par MercaNET
+y'a plein de trucs dans https://documentation.mercanet.bnpparibas.net/index.php?title=Dico_des_données, même si ils auraient dû le mettre autre part
+ * responseCode : 00=OK https://documentation.mercanet.bnpparibas.net/index.php?title=Dico_des_donn%C3%A9es#responseCode
+ * currentAmount : montant facturé au client (conversion de devises etc...)
+ * customerAccount : IBAN etc ..
+ * Iban : comme son nom l'indique
+ * customerData : tout à garder
 ### L'objet Transaction
 
 ##### Les Attributs
