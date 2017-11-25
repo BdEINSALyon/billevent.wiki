@@ -4,6 +4,9 @@
 Après le paiement, le client est redirigé vers /pay/{id}/check/ pour que l'api vérifie la transaction auprès de mercanet.
 
 **LE MONTANT EST EN CENTIMES**
+## Petites astuces :100: 
+ * le service Ultrahook permet de forwarder les requêtes POST vers un ordi dans le réseau local (il faut peut-être changer le DNS). il faut installer ``ruby``, ``gem`` et mettre sa clé d'API dans un fichier
+ * Pour désactiver la vérification CSRF dans une fonction, faire ``from django.views.decorators.csrf import csrf_exempt`` puis ``@csrf_exempt`` avant la fonction
 ### L'objet Transaction
 
 ##### Les Attributs
