@@ -1,3 +1,7 @@
+#doc DRF
+accéder à la BDD : ex : TransactionMercanet.objects.get(id=)
+.all()   .filter()     .count("id")
+
 ## Fonctionnement de l'API
 [WIP] on envoie l'id de la transaction à effectuer à /pay/{id}, l'api récupère le montant à faire payer depuis la DB et ça gère tout tout seul.
 
